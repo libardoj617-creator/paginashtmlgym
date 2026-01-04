@@ -48,15 +48,14 @@
     /* ====== FRANJA BLANCA (NAV) SE AJUSTA AL CONTENIDO ====== */
 nav {
   background: white;
-  padding: 8px 12px;     /* se ajusta al tamaño de los botones */
+  padding: 3px 10px;     /* se ajusta al tamaño de los botones */
   border-radius: 20px;
   display: inline-flex;  /* ancho según botones */
   flex-wrap: wrap;   /* responsiva */
-  gap: 8px;
   justify-content: center;
-  gap: 10px;             /* espacio entre botones */
+  gap: 3px; /* espacio entre botones */
   margin-bottom: 0;
-  margin-top: 2;            /* elimina centrado automático */
+  margin-top: 2;  /* elimina centrado automático */
   
 }
 
@@ -74,10 +73,6 @@ nav a {
   cursor: pointer;
   
 }
-
-
-
-
     nav a:hover{
      background-color: #72503b;
     }
@@ -119,9 +114,12 @@ nav a {
 
     .botones-ini div {/*estilo botones iniciar seccion*/
       flex: 1;
+      display: flex;
       padding: 6px;
       border-radius: 20px;
       font-weight: bold;
+      text-align: center;
+      justify-content: center;
     }
     .botones-ini button:active {
   background-color: #757575;
@@ -135,6 +133,7 @@ nav a {
 
     .botones-ini .inactive {/*botom registrarse*/
       background-color: #ddd;
+      
     }
 
     form input {
